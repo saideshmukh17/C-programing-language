@@ -1,0 +1,22 @@
+#include <stdio.h>
+int main()
+{
+    char title[30], author[30];
+    int price;
+
+    printf("Enter book title: ");
+    scanf("%s", title);
+
+    printf("Enter author: ");
+    scanf("%s", author);
+
+    printf("Enter price: ");
+    scanf("%d", &price);
+
+    printf("\nBook Details");
+    printf("\nTitle: %s", title);
+    printf("\nAuthor: %s", author);
+    printf("\nPrice: %d", price);
+
+    return 0;
+}
