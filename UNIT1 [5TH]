@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+    char product[30];
+    int quantity, price;
+
+    printf("Enter product name: ");
+    scanf("%s", product);
+
+    printf("Enter quantity: ");
+    scanf("%d", &quantity);
+
+    printf("Enter price: ");
+    scanf("%d", &price);
+
+    printf("\nProduct: %s", product);
+    printf("\nQuantity: %d", quantity);
+    printf("\nTotal Price: %d", quantity * price);
+
+    return 0;
+}
