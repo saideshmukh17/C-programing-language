@@ -1,0 +1,22 @@
+#include <stdio.h>
+int main()
+{
+    char name[30], department[30];
+    int id;
+
+    printf("Enter name: ");
+    scanf("%s", name);
+
+    printf("Enter employee ID: ");
+    scanf("%d", &id);
+
+    printf("Enter department: ");
+    scanf("%s", department);
+
+    printf("\nEmployee Details");
+    printf("\nName: %s", name);
+    printf("\nID: %d", id);
+    printf("\nDepartment: %s", department);
+
+    return 0;
+}# C-programing-language
